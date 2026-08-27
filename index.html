@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Love ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Hearts -->
+    <div class="hearts">
+        <span>♥</span>
+        <span>♡</span>
+        <span>♥</span>
+        <span>♡</span>
+        <span>♥</span>
+        <span>♡</span>
+        <span>♥</span>
+        <span>♡</span>
+    </div>
+
+
+    <!-- PAGE 1 -->
+    <section class="page active hero">
+
+        <div class="hero-content">
+
+            <p class="small-title">
+                I HAVE SOMETHING TO TELL YOU...
+            </p>
+
+            <h1>
+                Hey, <span>Beautiful</span> ❤️
+            </h1>
+
+            <p class="hero-text">
+                There is something I've been wanting to say to you
+                for a very long time.
+            </p>
+
+            <button onclick="nextPage()">
+                Open My Heart 💌
+            </button>
+
+        </div>
+
+        <div class="scroll">
+            Click the button ❤️
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 2 -->
+    <section class="page story">
+
+        <div class="card">
+
+            <div class="icon">
+                ♡
+            </div>
+
+            <p class="label">
+                THE TRUTH IS...
+            </p>
+
+            <h2>
+                You became someone<br>
+                very special to me.
+            </h2>
+
+            <p>
+                At first, I didn't know what was happening.
+                But little by little, I started looking forward
+                to seeing you, talking to you, and spending time
+                with you.
+            </p>
+
+            <p>
+                Somehow, you became one of the best parts
+                of my days.
+            </p>
+
+            <button onclick="nextPage()">
+                Keep Reading 💕
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 3 -->
+    <section class="page reasons">
+
+        <p class="label">
+            WHY YOU?
+        </p>
+
+        <h2>
+            It's the little things...
+        </h2>
+
+        <div class="reason-container">
+
+            <div class="reason">
+
+                <div>✨</div>
+
+                <h3>
+                    Your Presence
+                </h3>
+
+                <p>
+                    Just having you around somehow
+                    makes everything feel better.
+                </p>
+
+            </div>
+
+
+            <div class="reason">
+
+                <div>💬</div>
+
+                <h3>
+                    Your Words
+                </h3>
+
+                <p>
+                    I could talk with you for hours
+                    and still want more.
+                </p>
+
+            </div>
+
+
+            <div class="reason">
+
+                <div>💗</div>
+
+                <h3>
+                    Your Heart
+                </h3>
+
+                <p>
+                    Your kindness and the way you care
+                    make you truly special.
+                </p>
+
+            </div>
+
+        </div>
+
+        <button onclick="nextPage()">
+            There's More ❤️
+        </button>
+
+    </section>
+
+
+    <!-- PAGE 4 -->
+    <section class="page confession">
+
+        <div class="letter">
+
+            <div class="stamp">
+                ♥
+            </div>
+
+            <p class="label">
+                MY CONFESSION
+            </p>
+
+            <h2>
+                I think...
+            </h2>
+
+            <p class="big-text">
+                I fell in love with you.
+            </p>
+
+            <p>
+                I tried to keep it to myself.
+                I tried to act normal.
+                But every time I see you,
+                my heart has something else to say.
+            </p>
+
+            <p>
+                So today, I decided to stop hiding it.
+            </p>
+
+            <button onclick="nextPage()">
+                One Last Thing... 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 5 -->
+    <section class="page final">
+
+        <div class="final-glow"></div>
+
+        <div class="final-card">
+
+            <div class="heart-big">
+                ♥
+            </div>
+
+            <p class="label">
+                FROM MY HEART TO YOURS
+            </p>
+
+            <h1>
+                Will you be<br>
+                <span>my person?</span>
+            </h1>
+
+            <p class="final-text">
+                I don't promise that everything will always
+                be perfect.
+            </p>
+
+            <p class="final-text">
+                But I promise that if you choose me,
+                I'll always try my best to make you smile.
+            </p>
+
+
+            <div class="buttons">
+
+                <button class="yes" onclick="sayYes()">
+                    YES ❤️
+                </button>
+
+                <button class="no" id="noButton">
+                    NO 💔
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- POPUP -->
+    <div class="popup" id="popup">
+
+        <div class="popup-box">
+
+            <div class="popup-heart">
+                ❤️
+            </div>
+
+            <h2 id="popup-title">
+                I KNEW IT!
+            </h2>
+
+            <p id="popup-text">
+                You just made me the happiest person alive.
+            </p>
+
+            <button onclick="closePopup()">
+                Close 💕
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
